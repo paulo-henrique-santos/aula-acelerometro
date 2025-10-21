@@ -4,7 +4,7 @@ import { StyleSheet, Text, View, ImageBackground, TouchableOpacity } from 'react
 export default function TelaInicial() {
   return (
     <ImageBackground
-      source={require('@/assets/images/backgroundtelainicio.jpg')}
+      source={require('@/assets/images/fundovoceganhou2.jpg')}
       style={styles.background}
       resizeMode="cover"
     >
@@ -38,7 +38,7 @@ const styles = StyleSheet.create({
   box: {
     width: '100%',
     height: '60%',
-    backgroundColor: 'rgba(0, 0, 0, 0.85)',
+    backgroundColor: 'rgba(0, 0, 0, 0.79)',
     borderWidth: 2,
     borderColor: '#04ff00ff',
     borderRadius: 16,
@@ -70,12 +70,12 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
   },
   botao: {
-    backgroundColor: '#00ccff',
+    backgroundColor: '#04ff00ff',
     borderRadius: 10,
     paddingVertical: 14,
     paddingHorizontal: 30,
     marginBottom: 10,
-    shadowColor: '#00ffff',
+    shadowColor: '#07d303ff',
     shadowOffset: { width: 0, height: 0 },
     shadowOpacity: 0.9,
     shadowRadius: 12,
@@ -84,6 +84,6 @@ const styles = StyleSheet.create({
   textoBotao: {
     fontSize: 20,
     fontWeight: 'bold',
-    color: '#000',
+    color: '#fff',
   },
 });
